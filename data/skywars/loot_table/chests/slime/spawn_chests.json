@@ -8,15 +8,15 @@
           "type": "minecraft:item",
           "name": "minecraft:fishing_rod",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "knockback": 3
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "name": {"text": "Hot Rod", "color": "dark_red", "italic": false, "bold": true}
             }
           ]
@@ -25,15 +25,15 @@
           "type": "minecraft:item",
           "name": "minecraft:stick",
           "weight": 4,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "knockback": 2
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "name": {"text": "Funky Stick", "color": "dark_purple", "italic": false }
             }
           ]
@@ -42,15 +42,15 @@
           "type": "minecraft:item",
           "name": "minecraft:wooden_axe",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "knockback": 3
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "name": {"text": "Stick with a Hat", "color": "light_purple"}
             }
           ]
@@ -60,7 +60,7 @@
           "weight": 8
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
@@ -74,9 +74,9 @@
           "type": "minecraft:item",
           "name": "minecraft:splash_potion",
           "weight": 2,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:potion_contents": {
                   "custom_effects": [
@@ -90,7 +90,7 @@
               }
             },
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§aPotion if Leaping",
               "bold": true,
@@ -104,7 +104,7 @@
           "weight": 8
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
@@ -134,7 +134,7 @@
           "weight": 8
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
@@ -143,9 +143,9 @@
           "type": "minecraft:item",
           "name": "minecraft:bow",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "minecraft:punch": 1
               }
@@ -162,22 +162,22 @@
           "weight": 8
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 8.0,
-                "min": 4.0
+                "max": 8,
+                "min": 4
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:cooked_beef",
@@ -188,22 +188,22 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 16.0,
-                "min": 16.0
+                "max": 16,
+                "min": 16
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:slime_block",
@@ -211,15 +211,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 3.0,
-                "min": 3.0
+                "max": 3,
+                "min": 3
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:wind_charge",
@@ -227,15 +227,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 8.0,
-                "min": 8.0
+                "max": 8,
+                "min": 8
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:arrow",
@@ -243,15 +243,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 8.0,
-                "min": 8.0
+                "max": 8,
+                "min": 8
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:snowball",
@@ -262,7 +262,7 @@
           "weight": 1
         }
       ],
-      "rolls": 3.0
+      "rolls": 3
     }
   ],
   "random_sequence": "spawn_chests"

@@ -2,15 +2,15 @@
   "type": "minecraft:vault",
   "pools": [
     {
-      "rolls": 1.0,
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:bow",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "CAMPER BOW",
               "color": "#51ff00",
@@ -19,7 +19,7 @@
              }
             },
             {
-            "function": "minecraft:set_lore",
+            "type": "minecraft:set_lore",
             "lore": [
               {
                 "text": "He who holds the bow fears the shower",
@@ -29,13 +29,13 @@
             "mode": "insert"
             },
             {
-            "function": "minecraft:set_enchantments",
+            "type": "minecraft:set_enchantments",
             "enchantments": {
               "minecraft:infinity": 1
             }
             },
             {
-            "function": "minecraft:set_enchantments",
+            "type": "minecraft:set_enchantments",
             "enchantments": {
               "minecraft:power": 5
             }

@@ -8,7 +8,7 @@ execute if score -Map:Summorial options matches 1 run function skywars:islands/s
 execute if score -Map:Garage options matches 1 run function skywars:islands/spawngarage
 execute if score -Map:Honeycomb options matches 1 run function skywars:islands/spawnhoneycomb
 #Random Map
-execute if score -Map:Random options matches 1 run execute store result score entity random run random value 1..8
+execute if score -Map:Random options matches 1 run execute store result score .Map random run random value 1..8
 execute if score -Map:Random options matches 1 run execute if score .Map random matches 1 run function skywars:islands/spawnhibiscus
 execute if score -Map:Random options matches 1 run execute if score .Map random matches 2 run function skywars:islands/spawndwarf
 execute if score -Map:Random options matches 1 run execute if score .Map random matches 3 run function skywars:islands/spawnaegis

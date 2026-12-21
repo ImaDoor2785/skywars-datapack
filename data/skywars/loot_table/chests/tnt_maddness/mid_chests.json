@@ -8,9 +8,9 @@
           "type": "minecraft:item",
           "name": "minecraft:netherite_horse_armor",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§cT§fN§cT §8Launcher",
               "bold": true,
@@ -18,7 +18,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
              "components": {
                 "consumable":{
                     "consume_seconds": 10000
@@ -26,7 +26,7 @@
              }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "lore": [
                 {
                   "text": "§cHas a cooldown of 3 seconds"
@@ -35,7 +35,7 @@
               "mode":"insert"
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "TNT Launcher": true
@@ -48,9 +48,9 @@
           "type": "minecraft:item",
           "name": "minecraft:bow",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§cExplosive Bow",
               "bold": true,
@@ -58,7 +58,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "Explosive Bow": true
@@ -71,9 +71,9 @@
           "type": "minecraft:item",
           "name": "minecraft:stone_sword",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§cT§fN§cT §7Sword",
               "bold": true,
@@ -81,7 +81,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "TNT Sword": true
@@ -95,7 +95,7 @@
           "weight": 2
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
@@ -125,7 +125,7 @@
           "weight": 8
         }
       ],
-      "rolls": 2.0
+      "rolls": 2
     },
     {
       "bonus_rolls": 0.0,
@@ -134,9 +134,9 @@
           "type": "minecraft:item",
           "name": "minecraft:diamond_pickaxe",
           "weight": 1,
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "efficiency": 3
               }
@@ -168,22 +168,22 @@
           "weight": 20
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "bonus_rolls": 0.0,
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 16.0,
-                "min": 16.0
+                "max": 16,
+                "min": 16
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:tnt",
@@ -193,18 +193,18 @@
           "type": "minecraft:item",
           "name": "minecraft:tnt",
           "weight": 6,
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 4.0,
-                "min": 2.0
+                "max": 4,
+                "min": 2
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§cPrimed §fT§cN§fT",
               "bold": true,
@@ -212,7 +212,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "Primed TNT": true
@@ -225,18 +225,18 @@
           "type": "minecraft:item",
           "name": "minecraft:redstone_block",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 2.0,
-                "min": 1.0
+                "max": 2,
+                "min": 1
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§4Launch Pad",
               "bold": true,
@@ -244,7 +244,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "Launch Pad": true
@@ -257,18 +257,18 @@
           "type": "minecraft:item",
           "name": "minecraft:tnt",
           "weight": 3,
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 1.0,
-                "min": 1.0
+                "max": 1,
+                "min": 1
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             },
             {
-            "function": "minecraft:set_name",
+            "type": "minecraft:set_name",
             "name": {
               "text": "§7Insta§j-§4Boom",
               "bold": true,
@@ -276,7 +276,7 @@
              }
             },
             {
-            "function": "minecraft:set_components",
+            "type": "minecraft:set_components",
               "components": {
                 "minecraft:custom_data": {
                   "Insta-Boom": true
@@ -287,15 +287,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 4.0,
-                "min": 4.0
+                "max": 4,
+                "min": 4
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:creeper_spawn_egg",
@@ -303,15 +303,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
+          "modifier": [
             {
               "add": false,
               "count": {
                 "type": "minecraft:uniform",
-                "max": 4.0,
-                "min": 4.0
+                "max": 4,
+                "min": 4
               },
-              "function": "minecraft:set_count"
+              "type": "minecraft:set_count"
             }
           ],
           "name": "minecraft:arrow",
@@ -322,7 +322,7 @@
           "weight": 4
         }
       ],
-      "rolls": 4.0
+      "rolls": 4
     }
   ],
   "random_sequence": "spawn_chests"
