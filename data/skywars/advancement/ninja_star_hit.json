@@ -5,8 +5,8 @@
       "conditions": {
         "damage": {
           "source_entity": {
-            "type": "minecraft:player",
-            "equipment": {
+            "minecraft:entity_type": "minecraft:player",
+            "minecraft:equipment": {
               "mainhand": {
                 "items": ["minecraft:nether_star"],
                 "predicates": {"minecraft:custom_data": {"Ninja Star": true}}

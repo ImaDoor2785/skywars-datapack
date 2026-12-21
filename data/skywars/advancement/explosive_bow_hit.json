@@ -4,20 +4,12 @@
       "trigger": "minecraft:entity_hurt_player",
       "conditions": {
         "damage": {
-          "type": {
-            "tags": [
-              {
-                "expected": true,
-                "id": "minecraft:is_projectile"
-              }
-            ]
-          },
           "direct_entity": {
-            "type": "minecraft:arrow"
+            "minecraft:entity_type": "minecraft:arrow"
           },
           "source_entity": {
-            "type": "minecraft:player",
-            "equipment": {
+            "minecraft:entity_type": "minecraft:player",
+            "minecraft:equipment": {
               "mainhand": {
                 "items": [
                   "minecraft:bow"

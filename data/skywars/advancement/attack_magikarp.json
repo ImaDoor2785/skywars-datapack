@@ -4,15 +4,23 @@
       "trigger": "minecraft:player_hurt_entity",
       "conditions": {
         "player": {
-          "equipment": {
-            "mainhand": {
-              "items": ["minecraft:tropical_fish"],
-              "predicates": {"minecraft:custom_data": {"MagiKarp": true}}
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:equipment": {
+              "mainhand": {
+                "items": ["minecraft:tropical_fish"],
+                "predicates": {"minecraft:custom_data": {"MagiKarp": true}}
+              }
             }
           }
         },
         "entity": {
-          "type": "minecraft:player"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:player"
+          }
         }
       }
     }
