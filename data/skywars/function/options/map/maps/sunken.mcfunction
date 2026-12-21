@@ -6,5 +6,6 @@ scoreboard players reset -Map:Aegis options
 scoreboard players reset -Map:Dwarven options
 scoreboard players reset -Map:Hibiscus options
 scoreboard players reset -Map:Canopy options
+scoreboard players reset -Map:Random options
 function skywars:islands/spawnsunken
 kill @e[tag=spawnloot]

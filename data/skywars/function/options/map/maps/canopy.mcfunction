@@ -6,5 +6,6 @@ scoreboard players reset -Map:Sunken options
 scoreboard players reset -Map:Summorial options
 scoreboard players reset -Map:Garage options
 scoreboard players reset -Map:Honeycomb options
+scoreboard players reset -Map:Random options
 function skywars:islands/spawncanopy
 kill @e[tag=spawnloot]
