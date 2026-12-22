@@ -20,4 +20,7 @@ scoreboard players reset -Music:13 options
 scoreboard players reset -Music:Tears options
 scoreboard players reset -Music:Lava_Chicken options
 scoreboard players reset -Music:Pigstep options
+scoreboard players reset -Music:Bounce options
+scoreboard players reset -Music:Flurry options
 stopsound @a
+scoreboard players set RandomMusic random 0

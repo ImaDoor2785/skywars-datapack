@@ -37,4 +37,4 @@ execute if score .Random random matches 11 run scoreboard players reset .Random 
 
 #Music
 execute if score .Music cooldown matches 1.. run scoreboard players remove .Music cooldown 1
-execute if score .Music cooldown matches 1 run function skywars:options/music/musicoff
+execute if score .Music cooldown matches 1 run function skywars:options/music/random
