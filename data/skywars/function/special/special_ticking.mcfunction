@@ -31,6 +31,14 @@ execute as @e[type=item,nbt={Item:{id:"minecraft:minecart",components:{"minecraf
 effect give @a[nbt={Inventory:[{id:"minecraft:minecart",components:{"minecraft:custom_name":{text:"Hammond's Kart"}}}]}] minecraft:glowing 1 0 true
 execute as @a[nbt={SelectedItem:{id:"minecraft:minecart",components:{"minecraft:custom_name":{text:"Hammond's Kart"}}}}] run effect give @s minecraft:speed 1 4 true
 execute as @a[nbt={Inventory:[{id:"minecraft:minecart",components:{"minecraft:custom_name":{text:"Hammond's Kart"}}}]}] unless entity @s[nbt={SelectedItem:{id:"minecraft:minecart",components:{"minecraft:custom_name":{text:"Hammond's Kart"}}}}] run effect clear @s speed
+#Gerry's Boots
+execute if score Sound cooldown matches 3 run execute as @e[type=item,nbt={Item:{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}}] at @s run playsound minecraft:entity.breeze.shoot ambient @a ~ ~ ~ 2 1
+execute as @e[type=item,nbt={Item:{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}}] at @s run particle minecraft:cloud ~ ~0.5 ~0.5 0.0 0.2 0.2 .05 1
+effect give @a[nbt={Inventory:[{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}]}] minecraft:glowing 1 0 true
+
+#Sound Effects Tick
+scoreboard players add Sound cooldown 1
+execute if score Sound cooldown matches 5 run scoreboard players set Sound cooldown 0
 
 #Double Jump
 execute if score -Mode:Slime options matches 2 run function skywars:special/double_jump
