@@ -20,3 +20,4 @@ scoreboard objectives remove random
 scoreboard objectives remove cooldown
 scoreboard objectives remove tnt_launcher_cooldown
 scoreboard objectives remove gerrys_boots
+scoreboard objectives remove launch_pad

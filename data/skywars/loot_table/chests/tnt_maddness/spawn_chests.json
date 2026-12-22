@@ -46,7 +46,7 @@
             {
             "type": "minecraft:set_name",
             "name": {
-              "text": "§6Potion if Fire Resistance",
+              "text": "§6Potion of Fire Resistance",
               "bold": true,
               "italic": false
              }

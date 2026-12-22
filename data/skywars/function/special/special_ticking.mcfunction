@@ -54,3 +54,7 @@ tag @a[scores={cooldown=0}] remove beekeeped
 scoreboard players reset @a[predicate=skywars:sneak] gerrys_boots
 execute as @a[nbt={OnGround:1b}] if items entity @s armor.feet netherite_boots[custom_data={"Gerry's Boots":true}] if score @s gerrys_boots matches 15 run effect give @s levitation 1 23 true
 function skywars:special/gerrys_boots/gerrys_boots
+
+#Launch Pad
+scoreboard players remove @a[scores={launch_pad=1..}] launch_pad 1
+execute as @a[scores={launch_pad=10}] at @s run effect give @s resistance 1 9 true

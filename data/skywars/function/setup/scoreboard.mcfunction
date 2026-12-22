@@ -20,7 +20,7 @@ scoreboard objectives add random dummy Random
 scoreboard objectives add cooldown dummy Cooldown
 scoreboard objectives add tnt_launcher_cooldown dummy "TNT Launcher Cooldown"
 scoreboard objectives add gerrys_boots custom:sneak_time "Gerry's Boots"
-
+scoreboard objectives add launch_pad dummy Launch_Pad
 
 #Scoreboard Displays
 scoreboard objectives setdisplay sidebar options
