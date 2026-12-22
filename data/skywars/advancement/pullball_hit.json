@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "hit_by_snowball": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "entity_type": "minecraft:snowball"
+            },
+            "source_entity": {
+              "entity_type": "minecraft:player"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "skywars:special/pullball/pullball_hit"
+  }
+}
