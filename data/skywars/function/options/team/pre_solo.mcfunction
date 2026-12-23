@@ -1,2 +1,2 @@
-function skywars:ui/main/options
 function skywars:options/team/solo
+function skywars:ui/main/options

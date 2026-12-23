@@ -80,7 +80,7 @@ team join map -Map:Honeycomb
 team join mode -Mode:High_Power
 team join mode -Mode:Low_Power
 team join mode -Mode:Slime
-team join mode -Mode:TNTMaddness
+team join mode -Mode:Tnt_Madness
 team join mode -Mode:Random
  #Music
 team join music -Music:Off
@@ -105,6 +105,8 @@ team join music -Music:Mall
 team join music -Music:13
 team join music -Music:11
 team join music -Music:5
+team join music -Music:Bounce
+team join music -Music:Flurry
 #Special Weapons
 team join special -Special:On
 team join special -Special:Off

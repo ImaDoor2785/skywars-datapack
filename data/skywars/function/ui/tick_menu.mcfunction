@@ -1,42 +1,44 @@
 
 # Populate slots (0 to 26) with tagged items
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.0 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.1 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Red team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.2 with minecraft:red_wool[minecraft:item_name='§c§lRed',minecraft:custom_data={menu_btn:"red"}]
 execute if score .Red team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.2 with minecraft:light_gray_wool[minecraft:item_name='§c§lRed',minecraft:custom_data={menu_btn:"red"}]
-
 execute if score .Blue team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.3 with minecraft:blue_wool[minecraft:item_name='§9§lBlue',minecraft:custom_data={menu_btn:"blue"}]
 execute if score .Blue team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.3 with minecraft:light_gray_wool[minecraft:item_name='§9§lBlue',minecraft:custom_data={menu_btn:"blue"}]
-
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.4 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Green team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.5 with minecraft:lime_wool[minecraft:item_name='§a§lGreen',minecraft:custom_data={menu_btn:"green"}]
 execute if score .Green team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.5 with minecraft:light_gray_wool[minecraft:item_name='§a§lGreen',minecraft:custom_data={menu_btn:"green"}]
-
 execute if score .Yellow team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.6 with minecraft:yellow_wool[minecraft:item_name='§e§lYellow',minecraft:custom_data={menu_btn:"yellow"}]
 execute if score .Yellow team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.6 with minecraft:light_gray_wool[minecraft:item_name='§e§lYellow',minecraft:custom_data={menu_btn:"yellow"}]
-
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.7 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.8 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.9 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Aqua team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.10 with minecraft:light_blue_wool[minecraft:item_name='§b§lAqua',minecraft:custom_data={menu_btn:"aqua"}]
 execute if score .Aqua team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.10 with minecraft:light_gray_wool[minecraft:item_name='§b§lAqua',minecraft:custom_data={menu_btn:"aqua"}]
-
 execute if score .Cyan team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.11 with minecraft:cyan_wool[minecraft:item_name='§3§lCyan',minecraft:custom_data={menu_btn:"cyan"}]
 execute if score .Cyan team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.11 with minecraft:light_gray_wool[minecraft:item_name='§3§lCyan',minecraft:custom_data={menu_btn:"cyan"}]
-
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.12 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.13 with minecraft:gray_wool[minecraft:item_name='§7§lSpectator',minecraft:custom_data={menu_btn:"spectator"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.14 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Purple team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.15 with minecraft:purple_wool[minecraft:item_name='§5§lPurple',minecraft:custom_data={menu_btn:"purple"}]
 execute if score .Purple team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.15 with minecraft:light_gray_wool[minecraft:item_name='§5§lPurple',minecraft:custom_data={menu_btn:"purple"}]
-
 execute if score .Pink team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.16 with minecraft:pink_wool[minecraft:item_name='§d§lPink',minecraft:custom_data={menu_btn:"pink"}]
 execute if score .Pink team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.16 with minecraft:light_gray_wool[minecraft:item_name='§d§lPink',minecraft:custom_data={menu_btn:"pink"}]
-
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.17 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.18 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.19 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Orange team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.20 with minecraft:orange_wool[minecraft:item_name='§6§lOrange',minecraft:custom_data={menu_btn:"orange"}]
 execute if score .Orange team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.20 with minecraft:light_gray_wool[minecraft:item_name='§6§lOrange',minecraft:custom_data={menu_btn:"orange"}]
-
 execute if score .White team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.21 with minecraft:white_wool[minecraft:item_name='§f§lWhite',minecraft:custom_data={menu_btn:"white"}]
 execute if score .White team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.21 with minecraft:light_gray_wool[minecraft:item_name='§f§lWhite',minecraft:custom_data={menu_btn:"white"}]
-
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.22 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 execute if score .Dark_Red team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.23 with minecraft:red_concrete[minecraft:item_name='§4§lDark Red',minecraft:custom_data={menu_btn:"dark_red"}]
 execute if score .Dark_Red team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.23 with minecraft:light_gray_wool[minecraft:item_name='§4§lDark Red',minecraft:custom_data={menu_btn:"dark_red"}]
-
 execute if score .Dark_Blue team < .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.24 with minecraft:blue_concrete[minecraft:item_name='§1§lDark Blue',minecraft:custom_data={menu_btn:"dark_blue"}]
 execute if score .Dark_Blue team = .Teamlimit team as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.24 with minecraft:light_gray_wool[minecraft:item_name='§1§lDark Blue',minecraft:custom_data={menu_btn:"dark_blue"}]
-
-execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.13 with minecraft:gray_wool[minecraft:item_name='§7§lSpectator',minecraft:custom_data={menu_btn:"spectator"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.25 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~-5 container.26 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"team_filler"}]
 
 #Red 
 execute as @a[team=!red] if score .Red team < .Teamlimit team if items entity @s container.* *[minecraft:custom_data~{menu_btn:"red"}] run function skywars:options/team/team_colors/red
@@ -116,6 +118,10 @@ execute as @a[team=!spectator] if items entity @s player.cursor *[minecraft:cust
 execute as @a if items entity @a player.cursor *[minecraft:custom_data~{menu_btn:"spectator"}] run clear @s
 execute as @a if items entity @a container.* *[minecraft:custom_data~{menu_btn:"spectator"}] run clear @s
 
+#Team Filler
+execute as @a if items entity @a player.cursor *[minecraft:custom_data~{menu_btn:"team_filler"}] run clear @s
+execute as @a if items entity @a container.* *[minecraft:custom_data~{menu_btn:"team_filler"}] run clear @s
+
 #Throw Fix
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"red"}] run kill @s
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"blue"}] run kill @s
@@ -130,6 +136,8 @@ execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{me
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"dark_red"}] run kill @s
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"dark_blue"}] run kill @s
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"spectator"}] run kill @s
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"team_filler"}] run kill @s
+
 
 
 
@@ -162,11 +170,11 @@ execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{me
 
 
 #Rebuild
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"rebuild"}] run function skywars:setup/build
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"rebuild"}] run function skywars:setup/build
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"rebuild"}] run function skywars:setup/rebuild
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"rebuild"}] run function skywars:setup/rebuild
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"rebuild"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"rebuild"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"rebuild"}] on origin run function skywars:setup/build
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"rebuild"}] on origin run function skywars:setup/rebuild
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"rebuild"}] run kill @s
 
 

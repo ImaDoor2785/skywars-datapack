@@ -7,17 +7,6 @@ execute as @e[tag=base] at @s positioned ~-12 ~ ~-12 run tag @a[dx=24,dz=24] add
 execute at @e[tag=base] positioned ~ ~-90 ~ run kill @e[tag=!spectator,distance=110..115]
 execute as @e at @s run kill @s[y=280,dx=0,dy=0,dz=0,tag=!spectator]
 execute at @e[tag=base] run fill ~106 255 ~106 ~-106 255 ~-106 air
-#Show Stats
-kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"Show_Kills":true}}}}]
-kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"Show_Deaths":true}}}}]
-kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"Show_Wins":true}}}}]
-item replace entity @a[tag=spectator] hotbar.6 with minecraft:paper[minecraft:item_name="§a§lShow Kills",minecraft:consumable={consume_seconds:1000000},custom_data={Show_Kills:true}]
-item replace entity @a[tag=spectator] hotbar.7 with minecraft:paper[minecraft:item_name="§c§lShow Deaths",minecraft:consumable={consume_seconds:1000000},custom_data={Show_Deaths:true}]
-item replace entity @a[tag=spectator] hotbar.8 with minecraft:paper[minecraft:item_name="§b§lShow Wins",minecraft:consumable={consume_seconds:1000000},custom_data={Show_Wins:true}]
-execute as @e[tag=spectator,nbt={SelectedItem:{components:{"minecraft:custom_data":{"Show_Kills":true}}}}] run scoreboard objectives setdisplay sidebar kills
-execute as @e[tag=spectator,nbt={SelectedItem:{components:{"minecraft:custom_data":{"Show_Deaths":true}}}}] run scoreboard objectives setdisplay sidebar total-deaths
-execute as @e[tag=spectator,nbt={SelectedItem:{components:{"minecraft:custom_data":{"Show_Wins":true}}}}] run scoreboard objectives setdisplay sidebar wins
-execute if entity @a[tag=spectator,nbt={SelectedItem:{id:"minecraft:note_block"}}] run scoreboard objectives setdisplay sidebar options
 
 #Spectator
 execute at @a[scores={dead=1..}] run particle minecraft:explosion_emitter ~ ~ ~

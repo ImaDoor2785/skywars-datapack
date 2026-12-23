@@ -1,3 +1,7 @@
+scoreboard players reset -Mode:Low_Power options
+scoreboard players reset -Mode:High_Power options
+scoreboard players reset -Mode:Slime options
+scoreboard players reset -Mode:Tnt_Madness options
 execute store result score RandomMode random run random value 1..4
 execute if score RandomMode random matches 1 run scoreboard players set -Mode:Low_Power options 2
 execute if score RandomMode random matches 2 run scoreboard players set -Mode:High_Power options 2
