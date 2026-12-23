@@ -394,165 +394,165 @@ execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{me
 
 #Music
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"13"}] run function skywars:options/music/disc/13
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"13"}] run function skywars:options/music/disc/13
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"13"}] run function skywars:options/music/disc/pre-13
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"13"}] run function skywars:options/music/disc/pre-13
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"13"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"13"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"13"}] on origin run function skywars:options/music/disc/13
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"13"}] on origin run function skywars:options/music/disc/pre-13
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"13"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"5"}] run function skywars:options/music/disc/5
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"5"}] run function skywars:options/music/disc/5
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"5"}] run function skywars:options/music/disc/pre-5
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"5"}] run function skywars:options/music/disc/pre-5
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"5"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"5"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"5"}] on origin run function skywars:options/music/disc/5
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"5"}] on origin run function skywars:options/music/disc/pre-5
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"5"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"11"}] run function skywars:options/music/disc/11
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"11"}] run function skywars:options/music/disc/11
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"11"}] run function skywars:options/music/disc/pre-11
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"11"}] run function skywars:options/music/disc/pre-11
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"11"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"11"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"11"}] on origin run function skywars:options/music/disc/11
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"11"}] on origin run function skywars:options/music/disc/pre-11
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"11"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"blocks"}] run function skywars:options/music/disc/blocks
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"blocks"}] run function skywars:options/music/disc/blocks
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"blocks"}] run function skywars:options/music/disc/pre-blocks
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"blocks"}] run function skywars:options/music/disc/pre-blocks
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"blocks"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"blocks"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"blocks"}] on origin run function skywars:options/music/disc/blocks
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"blocks"}] on origin run function skywars:options/music/disc/pre-blocks
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"blocks"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"bounce"}] run function skywars:options/music/disc/bounce
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"bounce"}] run function skywars:options/music/disc/bounce
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"bounce"}] run function skywars:options/music/disc/pre-bounce
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"bounce"}] run function skywars:options/music/disc/pre-bounce
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"bounce"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"bounce"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"bounce"}] on origin run function skywars:options/music/disc/bounce
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"bounce"}] on origin run function skywars:options/music/disc/pre-bounce
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"bounce"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"cat"}] run function skywars:options/music/disc/cat
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"cat"}] run function skywars:options/music/disc/cat
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"cat"}] run function skywars:options/music/disc/pre-cat
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"cat"}] run function skywars:options/music/disc/pre-cat
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"cat"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"cat"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"cat"}] on origin run function skywars:options/music/disc/cat
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"cat"}] on origin run function skywars:options/music/disc/pre-cat
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"cat"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"chirp"}] run function skywars:options/music/disc/chirp
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"chirp"}] run function skywars:options/music/disc/chirp
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"chirp"}] run function skywars:options/music/disc/pre-chirp
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"chirp"}] run function skywars:options/music/disc/pre-chirp
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"chirp"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"chirp"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"chirp"}] on origin run function skywars:options/music/disc/chirp
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"chirp"}] on origin run function skywars:options/music/disc/pre-chirp
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"chirp"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run function skywars:options/music/disc/creator_music_box
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run function skywars:options/music/disc/creator_music_box
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run function skywars:options/music/disc/pre-creator_music_box
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run function skywars:options/music/disc/pre-creator_music_box
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator_music_box"}] on origin run function skywars:options/music/disc/creator_music_box
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator_music_box"}] on origin run function skywars:options/music/disc/pre-creator_music_box
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator_music_box"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator"}] run function skywars:options/music/disc/creator
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator"}] run function skywars:options/music/disc/creator
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator"}] run function skywars:options/music/disc/pre-creator
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator"}] run function skywars:options/music/disc/pre-creator
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"creator"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"creator"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator"}] on origin run function skywars:options/music/disc/creator
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator"}] on origin run function skywars:options/music/disc/pre-creator
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"creator"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"far"}] run function skywars:options/music/disc/far
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"far"}] run function skywars:options/music/disc/far
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"far"}] run function skywars:options/music/disc/pre-far
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"far"}] run function skywars:options/music/disc/pre-far
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"far"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"far"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"far"}] on origin run function skywars:options/music/disc/far
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"far"}] on origin run function skywars:options/music/disc/pre-far
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"far"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"flurry"}] run function skywars:options/music/disc/flurry
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"flurry"}] run function skywars:options/music/disc/flurry
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"flurry"}] run function skywars:options/music/disc/pre-flurry
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"flurry"}] run function skywars:options/music/disc/pre-flurry
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"flurry"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"flurry"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"flurry"}] on origin run function skywars:options/music/disc/flurry
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"flurry"}] on origin run function skywars:options/music/disc/pre-flurry
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"flurry"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run function skywars:options/music/disc/lava_chicken
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run function skywars:options/music/disc/lava_chicken
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run function skywars:options/music/disc/pre-lava_chicken
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run function skywars:options/music/disc/pre-lava_chicken
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"lava_chicken"}] on origin run function skywars:options/music/disc/lava_chicken
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"lava_chicken"}] on origin run function skywars:options/music/disc/pre-lava_chicken
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"lava_chicken"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mall"}] run function skywars:options/music/disc/mall
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mall"}] run function skywars:options/music/disc/mall
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mall"}] run function skywars:options/music/disc/pre-mall
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mall"}] run function skywars:options/music/disc/pre-mall
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mall"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mall"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mall"}] on origin run function skywars:options/music/disc/mall
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mall"}] on origin run function skywars:options/music/disc/pre-mall
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mall"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mellohi"}] run function skywars:options/music/disc/mellohi
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mellohi"}] run function skywars:options/music/disc/mellohi
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mellohi"}] run function skywars:options/music/disc/pre-mellohi
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mellohi"}] run function skywars:options/music/disc/pre-mellohi
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"mellohi"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"mellohi"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mellohi"}] on origin run function skywars:options/music/disc/mellohi
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mellohi"}] on origin run function skywars:options/music/disc/pre-mellohi
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"mellohi"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"otherside"}] run function skywars:options/music/disc/otherside
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"otherside"}] run function skywars:options/music/disc/otherside
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"otherside"}] run function skywars:options/music/disc/pre-otherside
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"otherside"}] run function skywars:options/music/disc/pre-otherside
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"otherside"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"otherside"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"otherside"}] on origin run function skywars:options/music/disc/otherside
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"otherside"}] on origin run function skywars:options/music/disc/pre-otherside
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"otherside"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"pigstep"}] run function skywars:options/music/disc/pigstep
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"pigstep"}] run function skywars:options/music/disc/pigstep
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"pigstep"}] run function skywars:options/music/disc/pre-pigstep
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"pigstep"}] run function skywars:options/music/disc/pre-pigstep
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"pigstep"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"pigstep"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"pigstep"}] on origin run function skywars:options/music/disc/pigstep
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"pigstep"}] on origin run function skywars:options/music/disc/pre-pigstep
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"pigstep"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"precipice"}] run function skywars:options/music/disc/precipice
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"precipice"}] run function skywars:options/music/disc/precipice
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"precipice"}] run function skywars:options/music/disc/pre-precipice
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"precipice"}] run function skywars:options/music/disc/pre-precipice
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"precipice"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"precipice"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"precipice"}] on origin run function skywars:options/music/disc/precipice
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"precipice"}] on origin run function skywars:options/music/disc/pre-precipice
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"precipice"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"relic"}] run function skywars:options/music/disc/relic
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"relic"}] run function skywars:options/music/disc/relic
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"relic"}] run function skywars:options/music/disc/pre-relic
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"relic"}] run function skywars:options/music/disc/pre-relic
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"relic"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"relic"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"relic"}] on origin run function skywars:options/music/disc/relic
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"relic"}] on origin run function skywars:options/music/disc/pre-relic
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"relic"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"stal"}] run function skywars:options/music/disc/stal
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"stal"}] run function skywars:options/music/disc/stal
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"stal"}] run function skywars:options/music/disc/pre-stal
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"stal"}] run function skywars:options/music/disc/pre-stal
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"stal"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"stal"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"stal"}] on origin run function skywars:options/music/disc/stal
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"stal"}] on origin run function skywars:options/music/disc/pre-stal
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"stal"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"strad"}] run function skywars:options/music/disc/strad
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"strad"}] run function skywars:options/music/disc/strad
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"strad"}] run function skywars:options/music/disc/pre-strad
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"strad"}] run function skywars:options/music/disc/pre-strad
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"strad"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"strad"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"strad"}] on origin run function skywars:options/music/disc/strad
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"strad"}] on origin run function skywars:options/music/disc/pre-strad
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"strad"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"tears"}] run function skywars:options/music/disc/tears
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"tears"}] run function skywars:options/music/disc/tears
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"tears"}] run function skywars:options/music/disc/pre-tears
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"tears"}] run function skywars:options/music/disc/pre-tears
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"tears"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"tears"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"tears"}] on origin run function skywars:options/music/disc/tears
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"tears"}] on origin run function skywars:options/music/disc/pre-tears
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"tears"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"wait"}] run function skywars:options/music/disc/wait
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"wait"}] run function skywars:options/music/disc/wait
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"wait"}] run function skywars:options/music/disc/pre-wait
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"wait"}] run function skywars:options/music/disc/pre-wait
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"wait"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"wait"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"wait"}] on origin run function skywars:options/music/disc/wait
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"wait"}] on origin run function skywars:options/music/disc/pre-wait
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"wait"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"ward"}] run function skywars:options/music/disc/ward
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"ward"}] run function skywars:options/music/disc/ward
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"ward"}] run function skywars:options/music/disc/pre-ward
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"ward"}] run function skywars:options/music/disc/pre-ward
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"ward"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"ward"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"ward"}] on origin run function skywars:options/music/disc/ward
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"ward"}] on origin run function skywars:options/music/disc/pre-ward
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"ward"}] run kill @s
 
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"music_off"}] run function skywars:options/music/pre-musicoff
@@ -562,10 +562,10 @@ execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"music_off"}] on origin run function skywars:options/music/pre-musicoff
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"music_off"}] run kill @s
 
-execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"random_music"}] run function skywars:options/music/random
-execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"random_music"}] run function skywars:options/music/random
+execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"random_music"}] run function skywars:options/music/pre-random
+execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"random_music"}] run function skywars:options/music/pre-random
 execute as @a if items entity @s container.* *[minecraft:custom_data~{menu_btn:"random_music"}] run clear @s
 execute as @a if items entity @s player.cursor *[minecraft:custom_data~{menu_btn:"random_music"}] run clear @s
-execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"random_music"}] on origin run function skywars:options/music/random
+execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"random_music"}] on origin run function skywars:options/music/pre-random
 execute as @e[type=item] if items entity @s contents *[minecraft:custom_data~{menu_btn:"random_music"}] run kill @s
 

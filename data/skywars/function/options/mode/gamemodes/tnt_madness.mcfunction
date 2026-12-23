@@ -1,4 +1,4 @@
-scoreboard players set -Mode:TNTMadness options 2
+scoreboard players set -Mode:Tnt_Madness options 2
 scoreboard players reset -Mode:Slime options 
 scoreboard players reset -Mode:High_Power options
 scoreboard players reset -Mode:Low_Power options

@@ -3,7 +3,7 @@ execute as @e[tag=base] at @e[tag=base] run item fill block ~ ~ ~5 container.* w
 #Maps
 execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.0 with minecraft:lever[minecraft:item_name='§c§lMusic Off',minecraft:custom_data={menu_btn:"music_off"}]
 execute if score -Music:Off options matches 0 as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.0 with minecraft:lever[minecraft:item_name='§c§lMusic Off',minecraft:custom_data={menu_btn:"music_off"},minecraft:enchantment_glint_override=true,lore=["§cCurrently Off"]]
-execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.1 with minecraft:suspicious_stew[minecraft:item_name='§3§lRandom',minecraft:custom_data={menu_btn:"random_music"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.1 with minecraft:suspicious_stew[minecraft:item_name='§3§lRandom',minecraft:custom_data={menu_btn:"random_music"},lore=["§7§oDoes not include 5,11,13"]]
 execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.2 with minecraft:music_disc_13[minecraft:item_name='§d§lDisc 13',minecraft:custom_data={menu_btn:"13"}]
 execute if score -Music:13 options matches 0 as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.2 with minecraft:music_disc_13[minecraft:item_name='§d§lDisc 13',minecraft:custom_data={menu_btn:"13"},minecraft:enchantment_glint_override=true,lore=["§aPlaying"]]
 execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.3 with minecraft:music_disc_cat[minecraft:item_name='§d§lCat',minecraft:custom_data={menu_btn:"cat"}]
