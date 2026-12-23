@@ -39,6 +39,20 @@ scoreboard players set .White online 0
 scoreboard players set .Dark_Blue online 0
 scoreboard players set .Dark_Red online 0
 
+scoreboard players set .Red team 0
+scoreboard players set .Blue team 0
+scoreboard players set .Green team 0
+scoreboard players set .Yellow team 0
+scoreboard players set .Aqua team 0
+scoreboard players set .Cyan team 0
+scoreboard players set .Purple team 0
+scoreboard players set .Pink team 0
+scoreboard players set .Orange team 0
+scoreboard players set .White team 0
+scoreboard players set .Dark_Blue team 0
+scoreboard players set .Dark_Red team 0
+
+
 title @a[team=dead] title {"text":"Game Over","color":"dark_red"}
 effect give @a slow_falling 2 1
 execute as @e[tag=base] at @s run tp @a @s
@@ -46,7 +60,7 @@ gamemode adventure @a
 gamerule fall_damage true
 effect clear @a jump_boost
 clear @a
-kill @e[type=!player,tag=!base]
+kill @e[type=!player,tag=!base,tag=!text]
 xp set @a 0 levels
 xp set @a 0
 tag @a remove DJ
