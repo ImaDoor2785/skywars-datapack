@@ -22,3 +22,4 @@ execute if score RandomMusic random matches 20 run function skywars:options/musi
 execute if score RandomMusic random matches 21 run function skywars:options/music/disc/bounce
 execute if score RandomMusic random matches 22 run function skywars:options/music/disc/flurry
 execute if score RandomMusic random matches 23 run function skywars:options/music/disc/5
+function skywars:ui/main/music

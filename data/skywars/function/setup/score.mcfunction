@@ -20,7 +20,7 @@ scoreboard players set .Dark_Red team 0
 
 #Scoreboard Setup
 function skywars:options/team/solo
-function skywars:options/map/maps/randommap
+function skywars:options/map/randommap
 function skywars:options/mode/gamemodes/low_power
 function skywars:options/mode/special/on
 function skywars:options/music/musicoff

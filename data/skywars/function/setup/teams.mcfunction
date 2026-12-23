@@ -64,6 +64,7 @@ tag @a add spectator
  #Teams
 team join team -TEAM:SOLO
 team join team -TEAM:DUOS
+team join team -TEAM:SQUADS
 team join team -TEAM:CHAOS
  #Maps
 team join map -Map:Random
@@ -80,6 +81,7 @@ team join mode -Mode:High_Power
 team join mode -Mode:Low_Power
 team join mode -Mode:Slime
 team join mode -Mode:TNTMaddness
+team join mode -Mode:Random
  #Music
 team join music -Music:Off
 team join music -Music:Cat

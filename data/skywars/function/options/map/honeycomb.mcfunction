@@ -9,3 +9,4 @@ scoreboard players reset -Map:Summorial options
 scoreboard players reset -Map:Random options
 function skywars:islands/spawnhoneycomb
 kill @e[tag=spawnloot]
+function skywars:ui/main/maps

@@ -55,4 +55,3 @@ team join spectator @a
 function skywars:teams/team_scores
 scoreboard players set .Endflag end 2
 scoreboard objectives setdisplay sidebar options
-function skywars:ui/main_ui

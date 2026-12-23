@@ -25,3 +25,4 @@ scoreboard players reset -Music:Bounce options
 scoreboard players reset -Music:Flurry options
 stopsound @a
 execute at @e[tag=base] run playsound music_disc.otherside ambient @a ~ ~ ~ 100
+function skywars:ui/main/music

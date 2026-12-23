@@ -23,4 +23,4 @@ scoreboard players reset -Music:Pigstep options
 scoreboard players reset -Music:Bounce options
 scoreboard players reset -Music:Flurry options
 stopsound @a
-scoreboard players set RandomMusic random 0
+scoreboard players set .Music cooldown 0

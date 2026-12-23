@@ -1,3 +1,7 @@
+#Repopulate Menu
+function skywars:ui/main/main_page
+
+
 #Team Online Check
 execute as @a[team=red] run scoreboard players set .Red online 1
 execute as @a[team=blue] run scoreboard players set .Blue online 1

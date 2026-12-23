@@ -1,0 +1,32 @@
+execute as @e[tag=base] at @e[tag=base] run item fill block ~ ~ ~5 container.* with air
+
+#Team Mode Selection
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.0 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.1 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.2 with minecraft:iron_sword[minecraft:item_name='§2§lSolos',minecraft:custom_data={menu_btn:"solos"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.3 with minecraft:bamboo_raft[minecraft:item_name='§9§lDuos',minecraft:custom_data={menu_btn:"duos"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.4 with minecraft:paper[minecraft:item_name='§f§lTeam Mode',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.5 with minecraft:yellow_harness[minecraft:item_name='§e§lSquads',minecraft:custom_data={menu_btn:"squads"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.6 with minecraft:redstone_block[minecraft:item_name='§4§lChaos',minecraft:custom_data={menu_btn:"chaos"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.7 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.8 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+#Gamemode Selection
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.9 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.10 with minecraft:wooden_sword[minecraft:item_name='§e§lLow Power',minecraft:custom_data={menu_btn:"low_power"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.11 with minecraft:diamond_sword[minecraft:item_name='§b§lHigh Power',minecraft:custom_data={menu_btn:"high_power"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.12 with minecraft:slime_ball[minecraft:item_name='§a§lSlime',minecraft:custom_data={menu_btn:"slime"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.13 with minecraft:paper[minecraft:item_name='§f§lGameMode',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.14 with minecraft:tnt_minecart[minecraft:item_name='§c§lT§f§ln§c§lt Madness',minecraft:custom_data={menu_btn:"tnt_madness"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.15 with minecraft:suspicious_stew[minecraft:item_name='§3§lRandom',minecraft:custom_data={menu_btn:"random"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.16 with minecraft:crying_obsidian[minecraft:item_name='§5§lToggle Special Items',minecraft:custom_data={menu_btn:"special_items"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.17 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+#Maps/Music
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.18 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.19 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.20 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.21 with minecraft:clock[minecraft:item_name='§6§lMaps',minecraft:custom_data={menu_btn:"maps"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.22 with minecraft:paper[minecraft:item_name='§f§lMaps/Music',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.23 with minecraft:jukebox[minecraft:item_name='§d§lMusic',minecraft:custom_data={menu_btn:"music"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.24 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.25 with minecraft:gray_stained_glass_pane[minecraft:item_name=' ',minecraft:custom_data={menu_btn:"options_filler"}]
+execute as @e[tag=base] at @e[tag=base] run item replace block ~ ~ ~5 container.26 with minecraft:arrow[minecraft:item_name='§f§lBack',minecraft:custom_data={menu_btn:"options_back"}]

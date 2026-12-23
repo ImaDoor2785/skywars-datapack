@@ -9,3 +9,4 @@ scoreboard players reset -Map:Canopy options
 scoreboard players reset -Map:Random options
 function skywars:islands/spawnsunken
 kill @e[tag=spawnloot]
+function skywars:ui/main/maps

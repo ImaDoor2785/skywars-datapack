@@ -7,10 +7,6 @@ execute as @e[tag=base] at @s positioned ~-12 ~ ~-12 run tag @a[dx=24,dz=24] add
 execute at @e[tag=base] positioned ~ ~-90 ~ run kill @e[tag=!spectator,distance=110..115]
 execute as @e at @s run kill @s[y=280,dx=0,dy=0,dz=0,tag=!spectator]
 
-#Team Selection
-kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"SELECT_TEAM":true}}}}]
-item replace entity @a[tag=spectator] hotbar.0 with minecraft:note_block[minecraft:item_name="§e§lSELECT TEAM",minecraft:consumable={consume_seconds:1000000},custom_data={SELECT_TEAM:true}]
-
 #Show Stats
 kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"Show_Kills":true}}}}]
 kill @e[type=item,nbt={Item:{components:{"minecraft:custom_data":{"Show_Deaths":true}}}}]
