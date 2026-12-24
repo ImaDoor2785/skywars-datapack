@@ -35,6 +35,7 @@ execute as @a[nbt={Inventory:[{id:"minecraft:minecart",components:{"minecraft:cu
 execute if score Sound cooldown matches 3 run execute as @e[type=item,nbt={Item:{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}}] at @s run playsound minecraft:entity.breeze.shoot ambient @a ~ ~ ~ 2 1
 execute as @e[type=item,nbt={Item:{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}}] at @s run particle minecraft:cloud ~ ~0.5 ~0.5 0.0 0.2 0.2 .05 1
 effect give @a[nbt={Inventory:[{id:"minecraft:netherite_boots",components:{"minecraft:custom_name":{text:"Gerry's Boots"}}}]}] minecraft:glowing 1 0 true
+execute as @a if items entity @s armor.feet netherite_boots[custom_data={"Gerry's Boots":true}] run effect give @s minecraft:glowing 1 0 true
 
 #Sound Effects Tick
 scoreboard players add Sound cooldown 1
