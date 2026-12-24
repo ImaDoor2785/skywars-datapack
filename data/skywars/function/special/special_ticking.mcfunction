@@ -48,7 +48,7 @@ scoreboard players remove @a[scores={cooldown=1..}] cooldown 1
 scoreboard players remove @a[scores={tnt_launcher_cooldown=1..}] tnt_launcher_cooldown 1
 
 #Explosive Bow
-execute if score -Mode:TNTMaddness options matches 2 run tag @e[type=arrow,nbt={inGround:1b}] add hit
+execute if score -Mode:Tnt_Madness options matches 2 run tag @e[type=arrow,nbt={inGround:1b}] add hit
 execute as @e[tag=hit] run function skywars:special/explosive_bow/explosive_bow_ground
 
 #Hammond's Kart

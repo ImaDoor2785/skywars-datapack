@@ -1,8 +1,6 @@
 #Score Checks
 scoreboard players set .Onlinelimit online 1
 scoreboard players set .Endflag end 2
-scoreboard players set .Teamlimit team 1
-scoreboard players set .Music cooldown 0
 
 #Team Scores
 scoreboard players set .Red team 0
