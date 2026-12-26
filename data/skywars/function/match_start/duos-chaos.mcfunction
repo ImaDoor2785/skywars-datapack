@@ -12,7 +12,7 @@ execute as @e[tag=spawn10] at @e[tag=base] run tp @a[team=white,distance=..12] @
 execute as @e[tag=spawn11] at @e[tag=base] run tp @a[team=dark_blue,distance=..12] @s
 execute as @e[tag=spawn12] at @e[tag=base] run tp @a[team=dark_red,distance=..12] @s
 
-function skywars:countdown/5
 execute unless score -Mode:Random options matches 2 run function skywars:chests/mid
 execute unless score -Mode:Random options matches 2 run function skywars:chests/spawn
 execute if score -Mode:Random options matches 2 run function skywars:chests/random
+function skywars:countdown/5
